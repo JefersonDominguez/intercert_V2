@@ -37,6 +37,16 @@ const RUIZ = {
     company_token: '3f8c2a61-7b40-4e95-a2d1-6c9e0b4f8a17',
 };
 
+const WALMER = {
+    company_id: 4,
+    company: 'WALMER ROBINSON RONCAL PONCE',
+    company_name: 'WALMER ROBINSON RONCAL PONCE',
+    company_country: 'Perú',
+    company_address: 'Perú',
+    company_addresses: [] as string[],
+    company_token: '9a4e1c72-3d58-4b16-8f20-5c7a9e1b4d63',
+};
+
 export const DEMO_CERTIFICATE = {
     id: 1,
     number: 'ICA-LGA-2512104',
@@ -113,10 +123,12 @@ const PROFILES = [
     { ...HENRRY, certificates: [DEMO_CERTIFICATE, DEMO_CERTIFICATE_ES] },
     { ...FRANKLIN, certificates: [DEMO_CERTIFICATE_FRANKLIN] },
     { ...RUIZ, certificates: [DEMO_CERTIFICATE_RUIZ] },
+    { ...WALMER, certificates: [] as Array<typeof DEMO_CERTIFICATE> },
 ];
 
 const PROFILE_TERMS: Record<number, string[]> = {
     3: ['RUIZ', 'ARCE', 'LUIS', 'ALEX'],
+    4: ['WALMER', 'ROBINSON', 'RONCAL', 'PONCE'],
 };
 
 export const DEMO_CERTIFICATES = PROFILES.flatMap((profile) => profile.certificates);
