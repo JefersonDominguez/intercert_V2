@@ -2,10 +2,12 @@ const PDF_URL = '/certificates/leed-green-associate-henrry-william-ramos-altamir
 const PDF_URL_ES = '/certificates/leed-green-associate-henrry-william-ramos-altamirano-es.pdf';
 const PDF_URL_FRANKLIN = '/certificates/franklin-atonio-meza-marcatona.pdf';
 const PDF_URL_RUIZ = '/certificates/ruiz-arce-luis-alex.pdf';
+const PDF_URL_WALMER = '/certificates/walmer-robinson-roncal-ponce.pdf';
 const QR_URL = '/certificates/qr-henrry.jpg';
 const QR_URL_ES = '/certificates/qr-henrry-es.png';
 const QR_URL_FRANKLIN = '/certificates/qr-franklin.png';
 const QR_URL_RUIZ = '/certificates/qr-ruiz.png';
+const QR_URL_WALMER = '/certificates/qr-walmer.png';
 
 const HENRRY = {
     company_id: 1,
@@ -119,11 +121,29 @@ export const DEMO_CERTIFICATE_RUIZ = {
     qr_image_url: QR_URL_RUIZ,
 };
 
+export const DEMO_CERTIFICATE_WALMER = {
+    id: 5,
+    number: 'ICA-LGA-2612101',
+    registration_number: 'ICA-LGA-2612101',
+    public_token: 'c8d2f1a6-4e73-4b90-a15c-7f3e2d8b6a41',
+    ...WALMER,
+    status: 'Activo',
+    issue_date: '2026-12-04',
+    initial_certification_date: '2026-12-04',
+    standard_code: 'LEED (Fundamentos de Liderazgo en Energía y Diseño Ambiental)',
+    iso_standard_code: 'LEED (Fundamentos de Liderazgo en Energía y Diseño Ambiental)',
+    standard_name: 'LEED (FUNDAMENTOS DE LIDERAZGO EN ENERGÍA Y DISEÑO AMBIENTAL)',
+    iso_standard_name: 'LEED (FUNDAMENTOS DE LIDERAZGO EN ENERGÍA Y DISEÑO AMBIENTAL)',
+    scope: 'Ha completado satisfactoriamente el curso de LEED (Fundamentos de Liderazgo en Energía y Diseño Ambiental) (250 horas): principios de construcción sostenible y enfoque integral del proyecto, en prácticas de construcción sostenible y en los principios LEED (Sitio, movilidad, agua y desempeño energético, Materiales, residuos y calidad ambiental interior, Documentación, evidencias y trazabilidad de créditos, Aplicación práctica y beneficios ambientales del sistema LEED). En reconocimiento a su compromiso con la sostenibilidad ambiental y el desarrollo de edificaciones responsables. Certificado emitido por INTERCERT.',
+    file_url: PDF_URL_WALMER,
+    qr_image_url: QR_URL_WALMER,
+};
+
 const PROFILES = [
     { ...HENRRY, certificates: [DEMO_CERTIFICATE, DEMO_CERTIFICATE_ES] },
     { ...FRANKLIN, certificates: [DEMO_CERTIFICATE_FRANKLIN] },
     { ...RUIZ, certificates: [DEMO_CERTIFICATE_RUIZ] },
-    { ...WALMER, certificates: [] as Array<typeof DEMO_CERTIFICATE> },
+    { ...WALMER, certificates: [DEMO_CERTIFICATE_WALMER] },
 ];
 
 const PROFILE_TERMS: Record<number, string[]> = {
@@ -170,6 +190,16 @@ const EXTRA_TERMS: Record<number, string[]> = {
         'ARCE',
         'LUIS',
         'ALEX',
+    ],
+    5: [
+        'LEED',
+        'Fundamentos de Liderazgo en Energia',
+        'Certificado de Capacitacion',
+        'ICA-LGA-2612101',
+        'WALMER',
+        'ROBINSON',
+        'RONCAL',
+        'PONCE',
     ],
 };
 
